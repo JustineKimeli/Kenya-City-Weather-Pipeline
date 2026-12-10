@@ -5,7 +5,7 @@ An incremental ETL pipeline for collecting, transforming, validating and analysi
 
 This project involved building a Python ETL pipeline to collect, transform, validate, and store historical weather data for five major towns: Nairobi, Mombasa, Kisumu, Nakuru, and Eldoret.
 The pipeline uses weather data from Open-Meteo and stores the processed records in a PostgreSQL database. It was designed to support both the initial historical data load and subsequent incremental updates.
-The main goal was to practise building a complete data pipeline, from API extraction to database loading and SQL-based analysis.
+The main goal was to  build a data pipeline, from API extraction to database loading and SQL-based analysis.
 
 ## 2. Approach
 
@@ -86,4 +86,3 @@ Weather data was obtained from the following Open-Meteo APIs:
 
 This project provided practical experience in building an end-to-end ETL pipeline using Python and PostgreSQL. It covered API integration, data transformation, validation, relational database design, incremental loading, logging, and SQL analysis.
 
-The initial load completed successfully, with all 3,515 extracted records accepted and loaded. Further testing of incremental loading, duplicate prevention, failure handling, and the seven-day Mombasa reload is still important to verify the remaining project requirements.

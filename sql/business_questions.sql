@@ -1,6 +1,12 @@
 
+======================================================
+BUSINESS QUESTIONS
+======================================================
+/*
 
----BUSINESS QUESTIONS-------------
+-- QUESTION 1: Which town had the most rainfall each month?
+
+*/
 WITH monthly_rainfall AS (
     SELECT
         c.name AS town,
@@ -34,14 +40,13 @@ ORDER BY month;
 
 
 
-
-
-
 -- --------------------------------------
 QUESTION 2
 -- --------------------------------------
-
+/*
 --------How many rainy days did each town experience during Long Rains and Short Rains?----
+*/
+
 SELECT
     c.name AS town,
     d.season,
@@ -68,8 +73,10 @@ ORDER BY
 QUESTION 3
 -------------------------------
 
-
+/*
 ---What were the hottest and coldest days in each town---
+*/
+
 WITH temperature_rankings AS (
     SELECT
         c.name AS town,
